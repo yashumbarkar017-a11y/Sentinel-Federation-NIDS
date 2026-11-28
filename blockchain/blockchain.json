@@ -1,0 +1,1860 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "index": 0,
+      "timestamp": "2026-09-25T09:31:13.239681+00:00",
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "data": {
+        "event": "GENESIS",
+        "network": "FL-HE-NIDS-private-ledger"
+      },
+      "hash": "7230dac54b71fc3104e8f36c70aaf08737b2a33b9caecf56dd3fdd6898ae306a"
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-09-25T09:31:13.764034+00:00",
+      "previous_hash": "7230dac54b71fc3104e8f36c70aaf08737b2a33b9caecf56dd3fdd6898ae306a",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "07ddcfd62ea6463ee787f79da7efbed657bc98e2cbba2971bd1b8956d8f5df45",
+        "encrypted_update_hash": "07ddcfd62ea6463ee787f79da7efbed657bc98e2cbba2971bd1b8956d8f5df45",
+        "ciphertext_size_bytes": 331525,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "c0a5dd992b1e0c33ac8138e98be748cc24cdfe01ada738885249203747e2d066"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-09-25T09:31:13.764749+00:00",
+      "previous_hash": "c0a5dd992b1e0c33ac8138e98be748cc24cdfe01ada738885249203747e2d066",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "f57fa51c158c6aade776a9063c739af7b83c0f152df8c1eede35dfc8156c2f6e",
+        "encrypted_update_hash": "f57fa51c158c6aade776a9063c739af7b83c0f152df8c1eede35dfc8156c2f6e",
+        "ciphertext_size_bytes": 331603,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "2d7b1aa1d5b399d3026737b20487f96701a4cea3ffd2dfad3ca69f69750a724f"
+    },
+    {
+      "index": 3,
+      "timestamp": "2026-09-25T09:31:13.765150+00:00",
+      "previous_hash": "2d7b1aa1d5b399d3026737b20487f96701a4cea3ffd2dfad3ca69f69750a724f",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "8d86f446d9e1bad574a9141b2e14f34786f8743d7e8ee74b4dfa02c57cd56c43",
+        "encrypted_update_hash": "8d86f446d9e1bad574a9141b2e14f34786f8743d7e8ee74b4dfa02c57cd56c43",
+        "ciphertext_size_bytes": 331520,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "bf4d9f2c0538c7d5893d3b0399b5324cfae1ada69b392a0bd83485d7a79d727e"
+    },
+    {
+      "index": 4,
+      "timestamp": "2026-09-25T09:31:13.765490+00:00",
+      "previous_hash": "bf4d9f2c0538c7d5893d3b0399b5324cfae1ada69b392a0bd83485d7a79d727e",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 1,
+        "model_version": "global-v1",
+        "aggregated_update_hash": "c633773ab943c8ec70d5d9194bb71f26f7bdb20fca2026082de6ec96d9cc882a",
+        "global_model_hash": "e60c284fe4418d0edcc0b6d08a3986b74480469ba4afc252ae2cd65d7c9886d6",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "d94d7df6dc163db6a5640100c93393e49ab166930514d4f8a7a68c1c7322c275"
+    },
+    {
+      "index": 5,
+      "timestamp": "2026-09-25T09:31:14.659968+00:00",
+      "previous_hash": "d94d7df6dc163db6a5640100c93393e49ab166930514d4f8a7a68c1c7322c275",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "821e30893452d3b529adf3cd492aa175b5ebfe024a7ea0f2db1996bab8deccb5",
+        "encrypted_update_hash": "821e30893452d3b529adf3cd492aa175b5ebfe024a7ea0f2db1996bab8deccb5",
+        "ciphertext_size_bytes": 331249,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "d91374aa65c15cb557c442ad4fa0873b8559297518d5059b8daa7e36a9497055"
+    },
+    {
+      "index": 6,
+      "timestamp": "2026-09-25T09:31:14.660740+00:00",
+      "previous_hash": "d91374aa65c15cb557c442ad4fa0873b8559297518d5059b8daa7e36a9497055",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "4018efe7def8ad709805724026fe57ab616db42734bcbec388aee6a1e04eded1",
+        "encrypted_update_hash": "4018efe7def8ad709805724026fe57ab616db42734bcbec388aee6a1e04eded1",
+        "ciphertext_size_bytes": 331337,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "2ad15a528c3f7b8044774c4ce04b08b272f4e09d8098d0fe056c68b8401eb2d5"
+    },
+    {
+      "index": 7,
+      "timestamp": "2026-09-25T09:31:14.661290+00:00",
+      "previous_hash": "2ad15a528c3f7b8044774c4ce04b08b272f4e09d8098d0fe056c68b8401eb2d5",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "20c64bd57c9a6df081267e62df3ebc5b2e1742affa1fc516661781222990fea3",
+        "encrypted_update_hash": "20c64bd57c9a6df081267e62df3ebc5b2e1742affa1fc516661781222990fea3",
+        "ciphertext_size_bytes": 331635,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "5cdbd60d25ee3d601d3103db4e2f073891e48c9efbaf1267291acaf431483e59"
+    },
+    {
+      "index": 8,
+      "timestamp": "2026-09-25T09:31:14.661766+00:00",
+      "previous_hash": "5cdbd60d25ee3d601d3103db4e2f073891e48c9efbaf1267291acaf431483e59",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 2,
+        "model_version": "global-v2",
+        "aggregated_update_hash": "2bbf5317fb5ba753fbf443d7b85fa648741dc3f7d0b132631e4952cc54c90c13",
+        "global_model_hash": "ee4886a2c0d31ec3bdbcd88e2894d83e09adf23121fa06f7c3bfa39e40cd21de",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "85bd37fb3c6cd8989727579f39041ec802bfcb8d37f27166baffeb6e039652d4"
+    },
+    {
+      "index": 9,
+      "timestamp": "2026-09-25T09:31:14.666471+00:00",
+      "previous_hash": "85bd37fb3c6cd8989727579f39041ec802bfcb8d37f27166baffeb6e039652d4",
+      "data": {
+        "event": "MODEL_REGISTERED",
+        "model_id": "0a2649f52baadb2e",
+        "model_version": "global-v2",
+        "training_round": 2,
+        "model_hash": "0a2649f52baadb2ee20e7b0ae4f23b6ee05b12d1d64f20f03a79e895d2691c30",
+        "artifact_name": "global_model.pkl",
+        "verification_status": "REGISTERED",
+        "round_model_hash": "ee4886a2c0d31ec3bdbcd88e2894d83e09adf23121fa06f7c3bfa39e40cd21de",
+        "xai_method": "SHAP TreeExplainer",
+        "xai_enabled": true,
+        "xai_top_features": 5
+      },
+      "hash": "b9d7ceeb6fba4ad7a5dfed25121f39209523146bff6ab35e79c8d8fc6f5ff864"
+    },
+    {
+      "index": 10,
+      "timestamp": "2026-09-25T09:39:00.950698+00:00",
+      "previous_hash": "b9d7ceeb6fba4ad7a5dfed25121f39209523146bff6ab35e79c8d8fc6f5ff864",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "a5051f897691416f783f50f293ec1e144183e02ffc22566724fc925d881f9790",
+        "encrypted_update_hash": "a5051f897691416f783f50f293ec1e144183e02ffc22566724fc925d881f9790",
+        "ciphertext_size_bytes": 330598,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "ed88dea4ae5c13ea7082d9ff0a857c78aa14b43e6fb05117a3382ddcf4a594b0"
+    },
+    {
+      "index": 11,
+      "timestamp": "2026-09-25T09:39:00.951615+00:00",
+      "previous_hash": "ed88dea4ae5c13ea7082d9ff0a857c78aa14b43e6fb05117a3382ddcf4a594b0",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "c6422156f25598810b2f35eb74744be2de9357813f5c0c6f2475ab3bd7598862",
+        "encrypted_update_hash": "c6422156f25598810b2f35eb74744be2de9357813f5c0c6f2475ab3bd7598862",
+        "ciphertext_size_bytes": 331529,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "248809109e27597e586e04bdfb3e0d4f3ad123a1ec915c8723e3f1b8b6a61846"
+    },
+    {
+      "index": 12,
+      "timestamp": "2026-09-25T09:39:00.952203+00:00",
+      "previous_hash": "248809109e27597e586e04bdfb3e0d4f3ad123a1ec915c8723e3f1b8b6a61846",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "06041cb71efd6b71344979f6ea67043b5fa7e28d96f5093f39553b4a6bd75176",
+        "encrypted_update_hash": "06041cb71efd6b71344979f6ea67043b5fa7e28d96f5093f39553b4a6bd75176",
+        "ciphertext_size_bytes": 330792,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "35866be81372265f2641f90c964e88f18c1bf6d82e743593f913356f5957f6a4"
+    },
+    {
+      "index": 13,
+      "timestamp": "2026-09-25T09:39:00.952818+00:00",
+      "previous_hash": "35866be81372265f2641f90c964e88f18c1bf6d82e743593f913356f5957f6a4",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 1,
+        "model_version": "global-v1",
+        "aggregated_update_hash": "2b32c13975040a5885bf3332b5c29990ad12cffd3878d83c67804be82ac68f32",
+        "global_model_hash": "e60c284fe4418d0edcc0b6d08a3986b74480469ba4afc252ae2cd65d7c9886d6",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "3f6e1096a5c152bbacdf72bb5983c17c4819a6758783caa21845cd0cbe03cb28"
+    },
+    {
+      "index": 14,
+      "timestamp": "2026-09-25T09:39:01.819788+00:00",
+      "previous_hash": "3f6e1096a5c152bbacdf72bb5983c17c4819a6758783caa21845cd0cbe03cb28",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "836ef3b31c10ad900625abbab794475ec36216866698fac4bbe7bdf6f664513d",
+        "encrypted_update_hash": "836ef3b31c10ad900625abbab794475ec36216866698fac4bbe7bdf6f664513d",
+        "ciphertext_size_bytes": 331560,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "d429dde003d07aa64adc04c2c503b0f2ade7c0ecb473d6835d835276bbe2e308"
+    },
+    {
+      "index": 15,
+      "timestamp": "2026-09-25T09:39:01.820856+00:00",
+      "previous_hash": "d429dde003d07aa64adc04c2c503b0f2ade7c0ecb473d6835d835276bbe2e308",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "a438a3c17b70e96d31479fdfd4dd4f623e18f774bb697cc82d3c61570a9db79a",
+        "encrypted_update_hash": "a438a3c17b70e96d31479fdfd4dd4f623e18f774bb697cc82d3c61570a9db79a",
+        "ciphertext_size_bytes": 330561,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "59336cb69cdd1f228a772f01933d27a844e65a040495cee079c9377accbba0dc"
+    },
+    {
+      "index": 16,
+      "timestamp": "2026-09-25T09:39:01.821441+00:00",
+      "previous_hash": "59336cb69cdd1f228a772f01933d27a844e65a040495cee079c9377accbba0dc",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "c18ba2da55d62b1bd973daa07269ee4d45f3cfb2eb251103220ec85d9c67cdf1",
+        "encrypted_update_hash": "c18ba2da55d62b1bd973daa07269ee4d45f3cfb2eb251103220ec85d9c67cdf1",
+        "ciphertext_size_bytes": 331579,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "41cd90913b32841e0b4c843979cc5cd3d78f8b5033eb3e794028f61380bc2d3a"
+    },
+    {
+      "index": 17,
+      "timestamp": "2026-09-25T09:39:01.822070+00:00",
+      "previous_hash": "41cd90913b32841e0b4c843979cc5cd3d78f8b5033eb3e794028f61380bc2d3a",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 2,
+        "model_version": "global-v2",
+        "aggregated_update_hash": "50e0fc3b7f5e3cfa3dd5cb2efe5195b1f3afbf6e063eaae28d6efb205d07904c",
+        "global_model_hash": "ee4886a2c0d31ec3bdbcd88e2894d83e09adf23121fa06f7c3bfa39e40cd21de",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "b5731ff19b69ce3f886d40a1f6ade88a61dd0082aa16fe87c9d94da1d4115634"
+    },
+    {
+      "index": 18,
+      "timestamp": "2026-09-25T09:39:01.826842+00:00",
+      "previous_hash": "b5731ff19b69ce3f886d40a1f6ade88a61dd0082aa16fe87c9d94da1d4115634",
+      "data": {
+        "event": "MODEL_REGISTERED",
+        "model_id": "0a2649f52baadb2e",
+        "model_version": "global-v2",
+        "training_round": 2,
+        "model_hash": "0a2649f52baadb2ee20e7b0ae4f23b6ee05b12d1d64f20f03a79e895d2691c30",
+        "artifact_name": "global_model.pkl",
+        "verification_status": "REGISTERED",
+        "round_model_hash": "ee4886a2c0d31ec3bdbcd88e2894d83e09adf23121fa06f7c3bfa39e40cd21de",
+        "xai_method": "SHAP TreeExplainer",
+        "xai_enabled": true,
+        "xai_top_features": 5
+      },
+      "hash": "ca90fea8aac65923fe43c613d79a08d828f0abe88337d1fc3d4d2fb3b654fd1f"
+    },
+    {
+      "index": 19,
+      "timestamp": "2026-09-25T09:39:36.148687+00:00",
+      "previous_hash": "ca90fea8aac65923fe43c613d79a08d828f0abe88337d1fc3d4d2fb3b654fd1f",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "529fb97307d582e0e0d8e779ba254969267bb849707616ca4de103a1c02e243e",
+        "encrypted_update_hash": "529fb97307d582e0e0d8e779ba254969267bb849707616ca4de103a1c02e243e",
+        "ciphertext_size_bytes": 330325,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "f7c6890a8b49fd0443706ab74035e522c06b83f4249bdaf8d97e52d9b55d3e35"
+    },
+    {
+      "index": 20,
+      "timestamp": "2026-09-25T09:39:36.149977+00:00",
+      "previous_hash": "f7c6890a8b49fd0443706ab74035e522c06b83f4249bdaf8d97e52d9b55d3e35",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "273a5929cb95cc3d2cd0c4ee31ed0ac119deb7014e266bf6a814cb20bb42ca6c",
+        "encrypted_update_hash": "273a5929cb95cc3d2cd0c4ee31ed0ac119deb7014e266bf6a814cb20bb42ca6c",
+        "ciphertext_size_bytes": 331157,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "b737d5075ea9b3e628d49d3920b7d527bd5f21e386db1ff8dccc270931421f55"
+    },
+    {
+      "index": 21,
+      "timestamp": "2026-09-25T09:39:36.150848+00:00",
+      "previous_hash": "b737d5075ea9b3e628d49d3920b7d527bd5f21e386db1ff8dccc270931421f55",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "645650dca28f1673b837c34b99171f7f8d58dbab254cea8103b63d292df1ffb5",
+        "encrypted_update_hash": "645650dca28f1673b837c34b99171f7f8d58dbab254cea8103b63d292df1ffb5",
+        "ciphertext_size_bytes": 331623,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "d43804d1e2812834ff88976f98a4d79081835ce734ff3391338daf3c978c338b"
+    },
+    {
+      "index": 22,
+      "timestamp": "2026-09-25T09:39:36.151536+00:00",
+      "previous_hash": "d43804d1e2812834ff88976f98a4d79081835ce734ff3391338daf3c978c338b",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 1,
+        "model_version": "global-v1",
+        "aggregated_update_hash": "e8c1847046550bda360c377f354fb467f8f00b50ebe6031004cf976ca03995d2",
+        "global_model_hash": "e60c284fe4418d0edcc0b6d08a3986b74480469ba4afc252ae2cd65d7c9886d6",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "0d8c6021c27341ace1d150cfbdd0fa1a462046474405f72808800da2796f1ca4"
+    },
+    {
+      "index": 23,
+      "timestamp": "2026-09-25T09:39:37.026410+00:00",
+      "previous_hash": "0d8c6021c27341ace1d150cfbdd0fa1a462046474405f72808800da2796f1ca4",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "28e3b849aa0c511981960e5838dbc1f99b293a124f6175d2ddd8fc57b06665ad",
+        "encrypted_update_hash": "28e3b849aa0c511981960e5838dbc1f99b293a124f6175d2ddd8fc57b06665ad",
+        "ciphertext_size_bytes": 331623,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "c25cfd0442e2e7852600535f9b67c76ac662857ce95e46af15b8546ff2835d8e"
+    },
+    {
+      "index": 24,
+      "timestamp": "2026-09-25T09:39:37.027632+00:00",
+      "previous_hash": "c25cfd0442e2e7852600535f9b67c76ac662857ce95e46af15b8546ff2835d8e",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "cbc3487d647309fe7928e4363f592db6d9ba7ec38c05cb0f2e53a4e2c1b4a911",
+        "encrypted_update_hash": "cbc3487d647309fe7928e4363f592db6d9ba7ec38c05cb0f2e53a4e2c1b4a911",
+        "ciphertext_size_bytes": 331487,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "46fec6ca8a151858f02ce9cff5616d1d35e6dec133bb2b88a39240df63123ff8"
+    },
+    {
+      "index": 25,
+      "timestamp": "2026-09-25T09:39:37.028540+00:00",
+      "previous_hash": "46fec6ca8a151858f02ce9cff5616d1d35e6dec133bb2b88a39240df63123ff8",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "f6dd2a44ba233eac76e5c655c733df193b542b8337d6d21890b3b5d1dca07b37",
+        "encrypted_update_hash": "f6dd2a44ba233eac76e5c655c733df193b542b8337d6d21890b3b5d1dca07b37",
+        "ciphertext_size_bytes": 331075,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "e1a2e287e00db100883864164321a49e9998497f51fd62aa32153f28372a4f50"
+    },
+    {
+      "index": 26,
+      "timestamp": "2026-09-25T09:39:37.029331+00:00",
+      "previous_hash": "e1a2e287e00db100883864164321a49e9998497f51fd62aa32153f28372a4f50",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 2,
+        "model_version": "global-v2",
+        "aggregated_update_hash": "84051ab6a3e245a5122168fea34e77f58bf5a0f6487774deb24af9e7182cc858",
+        "global_model_hash": "ee4886a2c0d31ec3bdbcd88e2894d83e09adf23121fa06f7c3bfa39e40cd21de",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "56a8ef2fdb25a8b6af69b10e802b33b256decd8443aecac99ec034adf86f8a3e"
+    },
+    {
+      "index": 27,
+      "timestamp": "2026-09-25T09:39:37.034468+00:00",
+      "previous_hash": "56a8ef2fdb25a8b6af69b10e802b33b256decd8443aecac99ec034adf86f8a3e",
+      "data": {
+        "event": "MODEL_REGISTERED",
+        "model_id": "0a2649f52baadb2e",
+        "model_version": "global-v2",
+        "training_round": 2,
+        "model_hash": "0a2649f52baadb2ee20e7b0ae4f23b6ee05b12d1d64f20f03a79e895d2691c30",
+        "artifact_name": "global_model.pkl",
+        "verification_status": "REGISTERED",
+        "round_model_hash": "ee4886a2c0d31ec3bdbcd88e2894d83e09adf23121fa06f7c3bfa39e40cd21de",
+        "xai_method": "SHAP TreeExplainer",
+        "xai_enabled": true,
+        "xai_top_features": 5
+      },
+      "hash": "0c0257b2b642ebad1b582f34dcbd96841d2936fa9765cc1ee909368bbcfae527"
+    },
+    {
+      "index": 28,
+      "timestamp": "2026-11-28T07:20:00.986408+00:00",
+      "previous_hash": "0c0257b2b642ebad1b582f34dcbd96841d2936fa9765cc1ee909368bbcfae527",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "0853714845f858dee3a88efa41c4bcba1d75068cdc2c3305803259226b08ec17",
+        "encrypted_update_hash": "0853714845f858dee3a88efa41c4bcba1d75068cdc2c3305803259226b08ec17",
+        "ciphertext_size_bytes": 331490,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "6df4f04156b6a1e6a5ea55ea69867e5a0d317d1af3fca9567b24e51db0fc47fc"
+    },
+    {
+      "index": 29,
+      "timestamp": "2026-11-28T07:20:00.987639+00:00",
+      "previous_hash": "6df4f04156b6a1e6a5ea55ea69867e5a0d317d1af3fca9567b24e51db0fc47fc",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "3b5ea75f51adcd60f98ded9c1fe17388ea03c95916fd85606fc3dece55d4283e",
+        "encrypted_update_hash": "3b5ea75f51adcd60f98ded9c1fe17388ea03c95916fd85606fc3dece55d4283e",
+        "ciphertext_size_bytes": 331557,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "bb63e8076e72e6b79fc34f0a3ee61b2ef2e366a1252480df5ff1731c50cf88a1"
+    },
+    {
+      "index": 30,
+      "timestamp": "2026-11-28T07:20:00.988573+00:00",
+      "previous_hash": "bb63e8076e72e6b79fc34f0a3ee61b2ef2e366a1252480df5ff1731c50cf88a1",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 1,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "d71fe77935924c2c309ca96c9c31082960d1caf7ee3a24b908af4be4b14db6d9",
+        "encrypted_update_hash": "d71fe77935924c2c309ca96c9c31082960d1caf7ee3a24b908af4be4b14db6d9",
+        "ciphertext_size_bytes": 331100,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v1",
+        "verification_status": "RECORDED"
+      },
+      "hash": "57285de0b2473bfc8fec408af906bd73ce20b6210291498e8bf194aa90703926"
+    },
+    {
+      "index": 31,
+      "timestamp": "2026-11-28T07:20:00.989520+00:00",
+      "previous_hash": "57285de0b2473bfc8fec408af906bd73ce20b6210291498e8bf194aa90703926",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 1,
+        "model_version": "global-v1",
+        "aggregated_update_hash": "140c95d8939a3f9e51c3fa153b58fa5fbf8e461e7e57b9fc40817c6a40f5640e",
+        "global_model_hash": "9ca8b32be72917740787ad74bbd77ca88c69f24e3ac291749cb1bd7e94bc5593",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "3c309c73bdf2478f98495c2adb40c91ed52660bc3ed1a5dd03cdcbe875bf689c"
+    },
+    {
+      "index": 32,
+      "timestamp": "2026-11-28T07:20:03.808395+00:00",
+      "previous_hash": "3c309c73bdf2478f98495c2adb40c91ed52660bc3ed1a5dd03cdcbe875bf689c",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "cc1fa1561481781156a556ab42f368e5bf9d680fd61a0f1bfa6459cc8f0c5b3b",
+        "encrypted_update_hash": "cc1fa1561481781156a556ab42f368e5bf9d680fd61a0f1bfa6459cc8f0c5b3b",
+        "ciphertext_size_bytes": 331599,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "d654ef6aa2e0cbf2248bc3b18d83653e438ca25f08c16b337556d63b5730ce51"
+    },
+    {
+      "index": 33,
+      "timestamp": "2026-11-28T07:20:03.809650+00:00",
+      "previous_hash": "d654ef6aa2e0cbf2248bc3b18d83653e438ca25f08c16b337556d63b5730ce51",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "9714328f4be161982e810c30cf482ac35c2a4158b1389a63d94f67112370d781",
+        "encrypted_update_hash": "9714328f4be161982e810c30cf482ac35c2a4158b1389a63d94f67112370d781",
+        "ciphertext_size_bytes": 331467,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "5a6baa231cf1e3e9ec7c710f4bc2ca8569ec91f1a8336ab7280fd5efbbc8b17a"
+    },
+    {
+      "index": 34,
+      "timestamp": "2026-11-28T07:20:03.810651+00:00",
+      "previous_hash": "5a6baa231cf1e3e9ec7c710f4bc2ca8569ec91f1a8336ab7280fd5efbbc8b17a",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 2,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "a9ae821fa8c4f2280a1d45dcc364aec64a681c3c6cc6df3b4f3332280ecad2ea",
+        "encrypted_update_hash": "a9ae821fa8c4f2280a1d45dcc364aec64a681c3c6cc6df3b4f3332280ecad2ea",
+        "ciphertext_size_bytes": 331687,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v2",
+        "verification_status": "RECORDED"
+      },
+      "hash": "8ccf6d81e069f1b1ecd6fed7d080d6c900fc36770b931cd977e2afa339604a3d"
+    },
+    {
+      "index": 35,
+      "timestamp": "2026-11-28T07:20:03.811624+00:00",
+      "previous_hash": "8ccf6d81e069f1b1ecd6fed7d080d6c900fc36770b931cd977e2afa339604a3d",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 2,
+        "model_version": "global-v2",
+        "aggregated_update_hash": "3a65d8daa2269c2981dbec75c09c1591179bc16918548622dbeaca665257e7b2",
+        "global_model_hash": "b1a9b7d237b33bbd36eec1ca7f35fce3783b32ae953b506d554ab0862bf6c1f1",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "6ea6fe03fe8344dc4eb876aa4b3c8b0b5ee34f42f4fde4c60aca6993ece984c9"
+    },
+    {
+      "index": 36,
+      "timestamp": "2026-11-28T07:20:07.951198+00:00",
+      "previous_hash": "6ea6fe03fe8344dc4eb876aa4b3c8b0b5ee34f42f4fde4c60aca6993ece984c9",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 3,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "c79ad314f2f4a828a01df06634c1947dd3cd7dbd2794adbf6fdeedf18db52913",
+        "encrypted_update_hash": "c79ad314f2f4a828a01df06634c1947dd3cd7dbd2794adbf6fdeedf18db52913",
+        "ciphertext_size_bytes": 331609,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v3",
+        "verification_status": "RECORDED"
+      },
+      "hash": "a13d7a450b6a43806cb98ad6c69fd32cf95a1dae4ec56d7b0a09b275e90ecdd1"
+    },
+    {
+      "index": 37,
+      "timestamp": "2026-11-28T07:20:07.952549+00:00",
+      "previous_hash": "a13d7a450b6a43806cb98ad6c69fd32cf95a1dae4ec56d7b0a09b275e90ecdd1",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 3,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "f25d724e68cb54b29f2c41d007315c14c1cc3d946272248821d1caf335879903",
+        "encrypted_update_hash": "f25d724e68cb54b29f2c41d007315c14c1cc3d946272248821d1caf335879903",
+        "ciphertext_size_bytes": 331403,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v3",
+        "verification_status": "RECORDED"
+      },
+      "hash": "77fec0e7c857fe72aee9b6aaf3bb1f162dbceba85bf9b8c1759f939c6426f8a7"
+    },
+    {
+      "index": 38,
+      "timestamp": "2026-11-28T07:20:07.953586+00:00",
+      "previous_hash": "77fec0e7c857fe72aee9b6aaf3bb1f162dbceba85bf9b8c1759f939c6426f8a7",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 3,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "122e8b5d80815460d4466b3cb232a4c4126889a727cbeae7ffc7f420d28f6ee9",
+        "encrypted_update_hash": "122e8b5d80815460d4466b3cb232a4c4126889a727cbeae7ffc7f420d28f6ee9",
+        "ciphertext_size_bytes": 331433,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v3",
+        "verification_status": "RECORDED"
+      },
+      "hash": "7532121a05ed407b63f373e5e8d03dc30fc2ae947fcc86e9c5afd8317bb5094a"
+    },
+    {
+      "index": 39,
+      "timestamp": "2026-11-28T07:20:07.954569+00:00",
+      "previous_hash": "7532121a05ed407b63f373e5e8d03dc30fc2ae947fcc86e9c5afd8317bb5094a",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 3,
+        "model_version": "global-v3",
+        "aggregated_update_hash": "293cc7c347f812ed4cc999296cafb1f00e6424cf72712acd7d82935213daf2e8",
+        "global_model_hash": "1def5d76790385782cac2d56f7f8b6d8db73c06c827b7dc889bb9c647ebe4667",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "c429b7218cef8423211e05cc04211e113cf0c962af13ebba6fc9207e8903206d"
+    },
+    {
+      "index": 40,
+      "timestamp": "2026-11-28T07:20:12.405401+00:00",
+      "previous_hash": "c429b7218cef8423211e05cc04211e113cf0c962af13ebba6fc9207e8903206d",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 4,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "c589d3db788f4d91311bfc07cafd12194cd008422c3122a7238423f9a4003a48",
+        "encrypted_update_hash": "c589d3db788f4d91311bfc07cafd12194cd008422c3122a7238423f9a4003a48",
+        "ciphertext_size_bytes": 331541,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v4",
+        "verification_status": "RECORDED"
+      },
+      "hash": "aa09d001caf118bf3f87b831ba83cb66f8f03c8b36ffeac8762c8385f7123f93"
+    },
+    {
+      "index": 41,
+      "timestamp": "2026-11-28T07:20:12.407197+00:00",
+      "previous_hash": "aa09d001caf118bf3f87b831ba83cb66f8f03c8b36ffeac8762c8385f7123f93",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 4,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "b5b380126b92b160ceeeb99e971b479b07d59908092f46b5456b7ca14f4bb65b",
+        "encrypted_update_hash": "b5b380126b92b160ceeeb99e971b479b07d59908092f46b5456b7ca14f4bb65b",
+        "ciphertext_size_bytes": 331653,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v4",
+        "verification_status": "RECORDED"
+      },
+      "hash": "bd1f4d175a72e0b9b6c51e71d9e1709706775b3a3e61f2b6ef4201d77cf808ce"
+    },
+    {
+      "index": 42,
+      "timestamp": "2026-11-28T07:20:12.408373+00:00",
+      "previous_hash": "bd1f4d175a72e0b9b6c51e71d9e1709706775b3a3e61f2b6ef4201d77cf808ce",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 4,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "8471e3474ac1e5d305451dcb01ab29024de9c9f47741ba8ec557764b1476abe2",
+        "encrypted_update_hash": "8471e3474ac1e5d305451dcb01ab29024de9c9f47741ba8ec557764b1476abe2",
+        "ciphertext_size_bytes": 331018,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v4",
+        "verification_status": "RECORDED"
+      },
+      "hash": "4d69cb11daf50c5fa5323143f3cf1d835fe1970e0c7c1a980fd7bce8b39103e0"
+    },
+    {
+      "index": 43,
+      "timestamp": "2026-11-28T07:20:12.409472+00:00",
+      "previous_hash": "4d69cb11daf50c5fa5323143f3cf1d835fe1970e0c7c1a980fd7bce8b39103e0",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 4,
+        "model_version": "global-v4",
+        "aggregated_update_hash": "e269011c4230f2a5d201267080afecdafe650dcb6023be06c971d6326afc18a6",
+        "global_model_hash": "6fab71ee4dbe44df7ea260199d131a24c1e926f227de92dc2596c835164b4a52",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "667a5bf13e5901282a1c593b92b89a14526d3a5e2a16101bee01d7d027b45ef1"
+    },
+    {
+      "index": 44,
+      "timestamp": "2026-11-28T07:20:18.029996+00:00",
+      "previous_hash": "667a5bf13e5901282a1c593b92b89a14526d3a5e2a16101bee01d7d027b45ef1",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 5,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "95677a8497aa0e796592bf92444e70444162fb43d47f558e568f76ba52ff7338",
+        "encrypted_update_hash": "95677a8497aa0e796592bf92444e70444162fb43d47f558e568f76ba52ff7338",
+        "ciphertext_size_bytes": 331368,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v5",
+        "verification_status": "RECORDED"
+      },
+      "hash": "7eb74e9ef439b9b5389a63117eef85a51544c36b9d2dd588d09193f9766680a1"
+    },
+    {
+      "index": 45,
+      "timestamp": "2026-11-28T07:20:18.031469+00:00",
+      "previous_hash": "7eb74e9ef439b9b5389a63117eef85a51544c36b9d2dd588d09193f9766680a1",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 5,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "e303d0817e53b4c5abeb06016584905038965c1b623d827e43fabb9dc96b4604",
+        "encrypted_update_hash": "e303d0817e53b4c5abeb06016584905038965c1b623d827e43fabb9dc96b4604",
+        "ciphertext_size_bytes": 331120,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v5",
+        "verification_status": "RECORDED"
+      },
+      "hash": "0aa66472045ddb8d273429747c544d4d49f02a704b35cab311067e8455c22c50"
+    },
+    {
+      "index": 46,
+      "timestamp": "2026-11-28T07:20:18.032608+00:00",
+      "previous_hash": "0aa66472045ddb8d273429747c544d4d49f02a704b35cab311067e8455c22c50",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 5,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "14199d8d7b7758b7e1546a106746d77c8da2fa85dc3d373180536ba6131253e5",
+        "encrypted_update_hash": "14199d8d7b7758b7e1546a106746d77c8da2fa85dc3d373180536ba6131253e5",
+        "ciphertext_size_bytes": 331402,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v5",
+        "verification_status": "RECORDED"
+      },
+      "hash": "d98d6f0135509586f399db0fcaa138838b06537da9bf9c156a8ba54ee10968e6"
+    },
+    {
+      "index": 47,
+      "timestamp": "2026-11-28T07:20:18.033783+00:00",
+      "previous_hash": "d98d6f0135509586f399db0fcaa138838b06537da9bf9c156a8ba54ee10968e6",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 5,
+        "model_version": "global-v5",
+        "aggregated_update_hash": "f6707e7e3a3b5e0a526442ba25bb984bbaa65716e7b928b89eaa12e7dfb4884c",
+        "global_model_hash": "9ce413cb10f31a1cff4be724e55b27958cff76f9020177bf9f7269b921ee9984",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "ac26cba33dc13af673fa9931a4c67b37936e4dd9ad4e53380ef059932a9fb722"
+    },
+    {
+      "index": 48,
+      "timestamp": "2026-11-28T07:20:24.584243+00:00",
+      "previous_hash": "ac26cba33dc13af673fa9931a4c67b37936e4dd9ad4e53380ef059932a9fb722",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 6,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "7547a0f12bfb7b94b3a6ef91d4dc1c79ab4ca8fd4713aaf5921fc0999c68f5fc",
+        "encrypted_update_hash": "7547a0f12bfb7b94b3a6ef91d4dc1c79ab4ca8fd4713aaf5921fc0999c68f5fc",
+        "ciphertext_size_bytes": 331408,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v6",
+        "verification_status": "RECORDED"
+      },
+      "hash": "e1e731a6b02479f999e28ac51aec42d524de244416e2e40af8a559923f921ade"
+    },
+    {
+      "index": 49,
+      "timestamp": "2026-11-28T07:20:24.585777+00:00",
+      "previous_hash": "e1e731a6b02479f999e28ac51aec42d524de244416e2e40af8a559923f921ade",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 6,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "8a4834d86b9b6cbdc071c7b50553f41cd7744eb87c0b5ea9a080867d1fe95d97",
+        "encrypted_update_hash": "8a4834d86b9b6cbdc071c7b50553f41cd7744eb87c0b5ea9a080867d1fe95d97",
+        "ciphertext_size_bytes": 331498,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v6",
+        "verification_status": "RECORDED"
+      },
+      "hash": "f4270c82ea2e9217b1377215f437c8160e35453ae7d200b38d023f6acdb11cff"
+    },
+    {
+      "index": 50,
+      "timestamp": "2026-11-28T07:20:24.587012+00:00",
+      "previous_hash": "f4270c82ea2e9217b1377215f437c8160e35453ae7d200b38d023f6acdb11cff",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 6,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "44c269b170e40e97b8925c55b0bd74d879ca3f7bdb3c30a59bf3e34eb901778a",
+        "encrypted_update_hash": "44c269b170e40e97b8925c55b0bd74d879ca3f7bdb3c30a59bf3e34eb901778a",
+        "ciphertext_size_bytes": 331627,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v6",
+        "verification_status": "RECORDED"
+      },
+      "hash": "f32901358c4aa8ac68eb3af88a0ac9df01244d2c549cc303b68936b1a37972e7"
+    },
+    {
+      "index": 51,
+      "timestamp": "2026-11-28T07:20:24.588112+00:00",
+      "previous_hash": "f32901358c4aa8ac68eb3af88a0ac9df01244d2c549cc303b68936b1a37972e7",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 6,
+        "model_version": "global-v6",
+        "aggregated_update_hash": "343bea7edc21759dd3d64d2ae75d4884a847433b24ce5b3e4c558dbdc5a4d090",
+        "global_model_hash": "c252c40fed79d96fb502bd355cad7ab2e0c8297d6c18e83d09952e307636d80d",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "2580d045f280a78f6af2a65f4c7e2719aa910896743152e75487d7872e2c6666"
+    },
+    {
+      "index": 52,
+      "timestamp": "2026-11-28T07:20:31.914040+00:00",
+      "previous_hash": "2580d045f280a78f6af2a65f4c7e2719aa910896743152e75487d7872e2c6666",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 7,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "e83e10318671e47f6b36290cf7328eb8d6c48f3abcb3b42557dadec23515b17e",
+        "encrypted_update_hash": "e83e10318671e47f6b36290cf7328eb8d6c48f3abcb3b42557dadec23515b17e",
+        "ciphertext_size_bytes": 331064,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v7",
+        "verification_status": "RECORDED"
+      },
+      "hash": "0b69876c806cf7aa3cd2516c2cb8a398cfc4ece2e1b6726584096b4ae21d120d"
+    },
+    {
+      "index": 53,
+      "timestamp": "2026-11-28T07:20:31.915729+00:00",
+      "previous_hash": "0b69876c806cf7aa3cd2516c2cb8a398cfc4ece2e1b6726584096b4ae21d120d",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 7,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "56c61e0035c0fb3d12f189ce1cbb57c5f397f042f3fce00805823d2eee9d2bb5",
+        "encrypted_update_hash": "56c61e0035c0fb3d12f189ce1cbb57c5f397f042f3fce00805823d2eee9d2bb5",
+        "ciphertext_size_bytes": 331616,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v7",
+        "verification_status": "RECORDED"
+      },
+      "hash": "6603ff8ce40b0f0a124b8c0d8fe9acaa9840a8665771959f993f839e430bb4b3"
+    },
+    {
+      "index": 54,
+      "timestamp": "2026-11-28T07:20:31.917056+00:00",
+      "previous_hash": "6603ff8ce40b0f0a124b8c0d8fe9acaa9840a8665771959f993f839e430bb4b3",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 7,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "8bdab0e9c5eafdde6da672a1ba9cfbdb33ad8c9b42406c9797ab8f05326d085c",
+        "encrypted_update_hash": "8bdab0e9c5eafdde6da672a1ba9cfbdb33ad8c9b42406c9797ab8f05326d085c",
+        "ciphertext_size_bytes": 331089,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v7",
+        "verification_status": "RECORDED"
+      },
+      "hash": "580142bca23d08c0b55d3595a5a563816946c83b370f4494477d21821ffa5170"
+    },
+    {
+      "index": 55,
+      "timestamp": "2026-11-28T07:20:31.918416+00:00",
+      "previous_hash": "580142bca23d08c0b55d3595a5a563816946c83b370f4494477d21821ffa5170",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 7,
+        "model_version": "global-v7",
+        "aggregated_update_hash": "4cbe2576bac1a6abbf03823844a26dd7e08e4311982c26379c4586def3ac2357",
+        "global_model_hash": "db9d2928de509828ed95205d08c5b4b2f24d4c5167078d966d5219a150e3ee47",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "8824dd92aed69609b842a774488233e6657adfc073abdaf1108f97786cf04f65"
+    },
+    {
+      "index": 56,
+      "timestamp": "2026-11-28T07:20:41.115108+00:00",
+      "previous_hash": "8824dd92aed69609b842a774488233e6657adfc073abdaf1108f97786cf04f65",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 8,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "7f5bf3c12517f86cee3f1d9e8dffcf9284a4f87aab31ddd4551a5bc2eafaf04d",
+        "encrypted_update_hash": "7f5bf3c12517f86cee3f1d9e8dffcf9284a4f87aab31ddd4551a5bc2eafaf04d",
+        "ciphertext_size_bytes": 331487,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v8",
+        "verification_status": "RECORDED"
+      },
+      "hash": "806d9ae34fa5fa301624104182d5effb111b0692d5ba6979bd4d13ba94d2150b"
+    },
+    {
+      "index": 57,
+      "timestamp": "2026-11-28T07:20:41.116859+00:00",
+      "previous_hash": "806d9ae34fa5fa301624104182d5effb111b0692d5ba6979bd4d13ba94d2150b",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 8,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "e634718aaeaf53187916e841977498104af81541da4ac0297b8dedcf1e11e38e",
+        "encrypted_update_hash": "e634718aaeaf53187916e841977498104af81541da4ac0297b8dedcf1e11e38e",
+        "ciphertext_size_bytes": 331388,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v8",
+        "verification_status": "RECORDED"
+      },
+      "hash": "d6b1b117b6312f06b976be1f01393989e1d3be947cab8944dbf63c33608cb3c5"
+    },
+    {
+      "index": 58,
+      "timestamp": "2026-11-28T07:20:41.118201+00:00",
+      "previous_hash": "d6b1b117b6312f06b976be1f01393989e1d3be947cab8944dbf63c33608cb3c5",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 8,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "b52580f04d79d399978f6e7b858b26e9798747cdca1d7c5d053c8645df9a3af7",
+        "encrypted_update_hash": "b52580f04d79d399978f6e7b858b26e9798747cdca1d7c5d053c8645df9a3af7",
+        "ciphertext_size_bytes": 330959,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v8",
+        "verification_status": "RECORDED"
+      },
+      "hash": "4fc68c5923ba5f70bc03ef190a7bd8dfe1d837df2b5f51d7dcb2554239f774f2"
+    },
+    {
+      "index": 59,
+      "timestamp": "2026-11-28T07:20:41.119567+00:00",
+      "previous_hash": "4fc68c5923ba5f70bc03ef190a7bd8dfe1d837df2b5f51d7dcb2554239f774f2",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 8,
+        "model_version": "global-v8",
+        "aggregated_update_hash": "ee349a6b1d71be0f89b89ebbfdf7088c4ca6a15d571ae7f8b94e777f7b0a8a91",
+        "global_model_hash": "a0cefae14a2d1b9cff44f06701dc783982b4f4a6e20b9c3ca56cd21e652bdce7",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "4f3eebb0c477bf3df43b3f7bd713b2e3d3b7415100109dd434f323c71866d901"
+    },
+    {
+      "index": 60,
+      "timestamp": "2026-11-28T07:20:50.090005+00:00",
+      "previous_hash": "4f3eebb0c477bf3df43b3f7bd713b2e3d3b7415100109dd434f323c71866d901",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 9,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "43050a199af86936559308be4531715df0fb505a4bee8f13094953697b7c9490",
+        "encrypted_update_hash": "43050a199af86936559308be4531715df0fb505a4bee8f13094953697b7c9490",
+        "ciphertext_size_bytes": 331544,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v9",
+        "verification_status": "RECORDED"
+      },
+      "hash": "4e2aee768eccfb759791c2260d2a63108bf8bcd3e2c1e6a447015557b1a29278"
+    },
+    {
+      "index": 61,
+      "timestamp": "2026-11-28T07:20:50.091945+00:00",
+      "previous_hash": "4e2aee768eccfb759791c2260d2a63108bf8bcd3e2c1e6a447015557b1a29278",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 9,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "c2df39d90cf02d8dca555173cbdcdf6e6850140321af1db595d1b331476d06d7",
+        "encrypted_update_hash": "c2df39d90cf02d8dca555173cbdcdf6e6850140321af1db595d1b331476d06d7",
+        "ciphertext_size_bytes": 330924,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v9",
+        "verification_status": "RECORDED"
+      },
+      "hash": "8a561c99dfcdf9cba66089e53a01b80c3d7d3305da4aabb3ee428e4f08eb04fa"
+    },
+    {
+      "index": 62,
+      "timestamp": "2026-11-28T07:20:50.093566+00:00",
+      "previous_hash": "8a561c99dfcdf9cba66089e53a01b80c3d7d3305da4aabb3ee428e4f08eb04fa",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 9,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "0954b9e475bd3535d989f7a7ba706ef2998a7b633a380dbb0a7bc80b2e34e6bf",
+        "encrypted_update_hash": "0954b9e475bd3535d989f7a7ba706ef2998a7b633a380dbb0a7bc80b2e34e6bf",
+        "ciphertext_size_bytes": 331621,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v9",
+        "verification_status": "RECORDED"
+      },
+      "hash": "ece3966efa6963943782a1906822c208e0ba2b941e90c2fcbc6751cc7f80ac30"
+    },
+    {
+      "index": 63,
+      "timestamp": "2026-11-28T07:20:50.095112+00:00",
+      "previous_hash": "ece3966efa6963943782a1906822c208e0ba2b941e90c2fcbc6751cc7f80ac30",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 9,
+        "model_version": "global-v9",
+        "aggregated_update_hash": "68c46a8abe973e0dc7a059224a2105381a1b8f3977edb7d10088ff03b5d127c1",
+        "global_model_hash": "d1488158410efa7114a0c1411cf539db111105f31517cfd13e7ccc78eb10b63e",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "b94a7dc7d9323cfbde2bd276e5d9209c4d1b7ac20da0a8f2a153d7036b6360d2"
+    },
+    {
+      "index": 64,
+      "timestamp": "2026-11-28T07:21:00.224934+00:00",
+      "previous_hash": "b94a7dc7d9323cfbde2bd276e5d9209c4d1b7ac20da0a8f2a153d7036b6360d2",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 10,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "c176d7a8cb166f10faed5d0dc5ba1c6f8a90602e8e96d146208137f9642eac42",
+        "encrypted_update_hash": "c176d7a8cb166f10faed5d0dc5ba1c6f8a90602e8e96d146208137f9642eac42",
+        "ciphertext_size_bytes": 331566,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v10",
+        "verification_status": "RECORDED"
+      },
+      "hash": "1fcc88ade64366bca112c3adc2ef43e417a9879bc357f372467b7c9448884ca4"
+    },
+    {
+      "index": 65,
+      "timestamp": "2026-11-28T07:21:00.226754+00:00",
+      "previous_hash": "1fcc88ade64366bca112c3adc2ef43e417a9879bc357f372467b7c9448884ca4",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 10,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "6fd1f5426dda8ec8df10b0ab5da5917939538a928698815347e105ca1c880b46",
+        "encrypted_update_hash": "6fd1f5426dda8ec8df10b0ab5da5917939538a928698815347e105ca1c880b46",
+        "ciphertext_size_bytes": 331109,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v10",
+        "verification_status": "RECORDED"
+      },
+      "hash": "884700d53867edc5fb10834578bc90d9e39911f74cbae30e560ea9f86766415f"
+    },
+    {
+      "index": 66,
+      "timestamp": "2026-11-28T07:21:00.228266+00:00",
+      "previous_hash": "884700d53867edc5fb10834578bc90d9e39911f74cbae30e560ea9f86766415f",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 10,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "44f5895693ba1fe8e5969037db3a7b5e1abe2f6586b6a938477bf5c9d0daca88",
+        "encrypted_update_hash": "44f5895693ba1fe8e5969037db3a7b5e1abe2f6586b6a938477bf5c9d0daca88",
+        "ciphertext_size_bytes": 331518,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v10",
+        "verification_status": "RECORDED"
+      },
+      "hash": "3ccdf7bd1bf4f430325dc8f4a1bc561dd22f488473fc2aa957b5eb8ab31ee70f"
+    },
+    {
+      "index": 67,
+      "timestamp": "2026-11-28T07:21:00.229788+00:00",
+      "previous_hash": "3ccdf7bd1bf4f430325dc8f4a1bc561dd22f488473fc2aa957b5eb8ab31ee70f",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 10,
+        "model_version": "global-v10",
+        "aggregated_update_hash": "bd1ea0c49c26582a40b65c80c43b45a10624124d5e3ae500146be3e7107a8751",
+        "global_model_hash": "70a4e697b4f0a11a20246ec136ed963373a0b447cf3c6c5640db2027f5add278",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "e55d4ca5fc757495456d16c35773a8309843e384ade0c94cd9d3f3331fc6fd4c"
+    },
+    {
+      "index": 68,
+      "timestamp": "2026-11-28T07:21:11.784580+00:00",
+      "previous_hash": "e55d4ca5fc757495456d16c35773a8309843e384ade0c94cd9d3f3331fc6fd4c",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 11,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "0d3cf8061eaad009fdfab83e9bb0f72024c8e861288b7859b24391d1f1dc85b8",
+        "encrypted_update_hash": "0d3cf8061eaad009fdfab83e9bb0f72024c8e861288b7859b24391d1f1dc85b8",
+        "ciphertext_size_bytes": 331664,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v11",
+        "verification_status": "RECORDED"
+      },
+      "hash": "ce917d7801929fef72956979f218895ba83f4d7075078978438cbddf2877e3e8"
+    },
+    {
+      "index": 69,
+      "timestamp": "2026-11-28T07:21:11.786560+00:00",
+      "previous_hash": "ce917d7801929fef72956979f218895ba83f4d7075078978438cbddf2877e3e8",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 11,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "a8449b7df8e9a93ebf4e25edfb9c8a1aba79b129410c38d581b43e7316c9a255",
+        "encrypted_update_hash": "a8449b7df8e9a93ebf4e25edfb9c8a1aba79b129410c38d581b43e7316c9a255",
+        "ciphertext_size_bytes": 331064,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v11",
+        "verification_status": "RECORDED"
+      },
+      "hash": "a7d17778fb6d80338985d090d6bd10454642a488c18bafc8f03c2fe09de3ec4d"
+    },
+    {
+      "index": 70,
+      "timestamp": "2026-11-28T07:21:11.788245+00:00",
+      "previous_hash": "a7d17778fb6d80338985d090d6bd10454642a488c18bafc8f03c2fe09de3ec4d",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 11,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "69e907556c2963172b4c16d230577353c4fc6e29a08266d601fe551ec0ec26e1",
+        "encrypted_update_hash": "69e907556c2963172b4c16d230577353c4fc6e29a08266d601fe551ec0ec26e1",
+        "ciphertext_size_bytes": 331523,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v11",
+        "verification_status": "RECORDED"
+      },
+      "hash": "56004740b2e2d1169a8aaabfd67d0a91d6766c93fca0f1da8c2f5961eef0c132"
+    },
+    {
+      "index": 71,
+      "timestamp": "2026-11-28T07:21:11.789868+00:00",
+      "previous_hash": "56004740b2e2d1169a8aaabfd67d0a91d6766c93fca0f1da8c2f5961eef0c132",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 11,
+        "model_version": "global-v11",
+        "aggregated_update_hash": "48b419f3c9e6941ddbe4368b0eff47f17732e13ad525a07e9b6ffc2ff04c76aa",
+        "global_model_hash": "f258f14720c51958187ba768b769de29bf7cfa220ac86d916c7839bb259c4c5e",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "234c1b89bac547a462161f53df588aae828cee302e667ac2e225f2871fe00326"
+    },
+    {
+      "index": 72,
+      "timestamp": "2026-11-28T07:21:24.499734+00:00",
+      "previous_hash": "234c1b89bac547a462161f53df588aae828cee302e667ac2e225f2871fe00326",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 12,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "7dde3da4ecc550e40b7e238976509420422bb7167d09cd9502c3db633334dc5a",
+        "encrypted_update_hash": "7dde3da4ecc550e40b7e238976509420422bb7167d09cd9502c3db633334dc5a",
+        "ciphertext_size_bytes": 331140,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v12",
+        "verification_status": "RECORDED"
+      },
+      "hash": "74cf0f5dc052aecebd889bd9053f4985f97c7d92baf9cf173c77806eb8157019"
+    },
+    {
+      "index": 73,
+      "timestamp": "2026-11-28T07:21:24.501767+00:00",
+      "previous_hash": "74cf0f5dc052aecebd889bd9053f4985f97c7d92baf9cf173c77806eb8157019",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 12,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "6273db39284c5bfd74df3c76dc246f054f06faf0057f9c58f7f56f482c809be8",
+        "encrypted_update_hash": "6273db39284c5bfd74df3c76dc246f054f06faf0057f9c58f7f56f482c809be8",
+        "ciphertext_size_bytes": 331687,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v12",
+        "verification_status": "RECORDED"
+      },
+      "hash": "4f53438986047881755fadd63934c157781eec19e94cacc097609d764da7d426"
+    },
+    {
+      "index": 74,
+      "timestamp": "2026-11-28T07:21:24.503296+00:00",
+      "previous_hash": "4f53438986047881755fadd63934c157781eec19e94cacc097609d764da7d426",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 12,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "24f5cd9dc80ee8cf28dd239d4af817724e3242eb98365d2d5406359cea602c44",
+        "encrypted_update_hash": "24f5cd9dc80ee8cf28dd239d4af817724e3242eb98365d2d5406359cea602c44",
+        "ciphertext_size_bytes": 331649,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v12",
+        "verification_status": "RECORDED"
+      },
+      "hash": "471ec74c6753b55177a6a66204245365f87f074d27f70cad921882645addd3af"
+    },
+    {
+      "index": 75,
+      "timestamp": "2026-11-28T07:21:24.504839+00:00",
+      "previous_hash": "471ec74c6753b55177a6a66204245365f87f074d27f70cad921882645addd3af",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 12,
+        "model_version": "global-v12",
+        "aggregated_update_hash": "0f837ad16001d6c40f06669d6083f941ca9e58c9b246701663c7c97630959154",
+        "global_model_hash": "784337967667f932dfe2fb0c460d0c5dffef36fc63fbc7836547652aad5f3f2f",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "e69f459f9144cea755d730d5150b7277a31da42633c6ed621fd0d9af81c8eb1e"
+    },
+    {
+      "index": 76,
+      "timestamp": "2026-11-28T07:21:38.114124+00:00",
+      "previous_hash": "e69f459f9144cea755d730d5150b7277a31da42633c6ed621fd0d9af81c8eb1e",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 13,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "120cfa5ceceab7c9d4367be78b31d028cfd710879f3cbd0adb0a0164ffe8675a",
+        "encrypted_update_hash": "120cfa5ceceab7c9d4367be78b31d028cfd710879f3cbd0adb0a0164ffe8675a",
+        "ciphertext_size_bytes": 331656,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v13",
+        "verification_status": "RECORDED"
+      },
+      "hash": "dfb34126e8174c4bbcea9434da7f62d47a15fa573b4c8230e6e47a8f7a21d0e3"
+    },
+    {
+      "index": 77,
+      "timestamp": "2026-11-28T07:21:38.116028+00:00",
+      "previous_hash": "dfb34126e8174c4bbcea9434da7f62d47a15fa573b4c8230e6e47a8f7a21d0e3",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 13,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "f80dd7d0c28e747564ec766ceb3137f9e0e751f5d5705635bc9b663710ab9e60",
+        "encrypted_update_hash": "f80dd7d0c28e747564ec766ceb3137f9e0e751f5d5705635bc9b663710ab9e60",
+        "ciphertext_size_bytes": 331679,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v13",
+        "verification_status": "RECORDED"
+      },
+      "hash": "b3d47af7de1bf9c06f254a8c6f74729b60335d5c9880788c4a8079cb338aeb76"
+    },
+    {
+      "index": 78,
+      "timestamp": "2026-11-28T07:21:38.117735+00:00",
+      "previous_hash": "b3d47af7de1bf9c06f254a8c6f74729b60335d5c9880788c4a8079cb338aeb76",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 13,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "80385b79de8e68567ba4d87e982b8e11d99e9a82deb46471999a947a81299c32",
+        "encrypted_update_hash": "80385b79de8e68567ba4d87e982b8e11d99e9a82deb46471999a947a81299c32",
+        "ciphertext_size_bytes": 331546,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v13",
+        "verification_status": "RECORDED"
+      },
+      "hash": "3980f3c9188ff669280fcea773b2e0ec85fe3db7e7d9b65cf15037bbac6991bf"
+    },
+    {
+      "index": 79,
+      "timestamp": "2026-11-28T07:21:38.119378+00:00",
+      "previous_hash": "3980f3c9188ff669280fcea773b2e0ec85fe3db7e7d9b65cf15037bbac6991bf",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 13,
+        "model_version": "global-v13",
+        "aggregated_update_hash": "5bde116a67b1adbfc7626dd8898e4348a83f06f1d74fb21b4f2505e45e58ad31",
+        "global_model_hash": "3228bc8d9ea2ff8ae73eef5a8e9258dc8756dd6b8967cdabd8533778f8b381b7",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "510a1e1a739cc66c327e8391e7a6f45cdb5b660cfb90398525614df4ceacde04"
+    },
+    {
+      "index": 80,
+      "timestamp": "2026-11-28T07:21:53.138511+00:00",
+      "previous_hash": "510a1e1a739cc66c327e8391e7a6f45cdb5b660cfb90398525614df4ceacde04",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 14,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "409858ee63a71bd91c22a9774d5c222d8c537d872175df3b7ea2c42bee515dbb",
+        "encrypted_update_hash": "409858ee63a71bd91c22a9774d5c222d8c537d872175df3b7ea2c42bee515dbb",
+        "ciphertext_size_bytes": 331624,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v14",
+        "verification_status": "RECORDED"
+      },
+      "hash": "c0ce346f6498f7b389a889b520615d4c1f8a910a9474cbdfc5c41fdbd2cd2338"
+    },
+    {
+      "index": 81,
+      "timestamp": "2026-11-28T07:21:53.140623+00:00",
+      "previous_hash": "c0ce346f6498f7b389a889b520615d4c1f8a910a9474cbdfc5c41fdbd2cd2338",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 14,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "4a418500f34f75da2be1b5a39064ba23ea017c8e33088ecbebe2849c0da88a9b",
+        "encrypted_update_hash": "4a418500f34f75da2be1b5a39064ba23ea017c8e33088ecbebe2849c0da88a9b",
+        "ciphertext_size_bytes": 331179,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v14",
+        "verification_status": "RECORDED"
+      },
+      "hash": "e9ff9455e05b4c4ecc232b0eb48732566429ac46c8a4abaf8f61b65cd6c4cd33"
+    },
+    {
+      "index": 82,
+      "timestamp": "2026-11-28T07:21:53.142416+00:00",
+      "previous_hash": "e9ff9455e05b4c4ecc232b0eb48732566429ac46c8a4abaf8f61b65cd6c4cd33",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 14,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "2c09c3f93eedd6445b0cf2a91fbdbdfb5714b451100eb4ef46e2fce2ad25f00f",
+        "encrypted_update_hash": "2c09c3f93eedd6445b0cf2a91fbdbdfb5714b451100eb4ef46e2fce2ad25f00f",
+        "ciphertext_size_bytes": 331661,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v14",
+        "verification_status": "RECORDED"
+      },
+      "hash": "909380df63ad24f42e6bc16ed87a051c4e146bc9999289d4ccda3ff081f7756a"
+    },
+    {
+      "index": 83,
+      "timestamp": "2026-11-28T07:21:53.144135+00:00",
+      "previous_hash": "909380df63ad24f42e6bc16ed87a051c4e146bc9999289d4ccda3ff081f7756a",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 14,
+        "model_version": "global-v14",
+        "aggregated_update_hash": "a0d1cf32441b75988518314a79384d3184d04fa47c50b70fcc4a61d212d7d52e",
+        "global_model_hash": "bc10d849d22500d1fb93a0563cc8e9995235b25300799c23a74e4ec778b3bf11",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "3c7b03c750580d416245ef1024e5c3e4d519504959f2aa2a4e6aa32bab450bb8"
+    },
+    {
+      "index": 84,
+      "timestamp": "2026-11-28T07:22:09.598755+00:00",
+      "previous_hash": "3c7b03c750580d416245ef1024e5c3e4d519504959f2aa2a4e6aa32bab450bb8",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 15,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "8ab28d36361ba1766a47a2908b0b4451b47f83bc55ac0e19f8a8dc933404b978",
+        "encrypted_update_hash": "8ab28d36361ba1766a47a2908b0b4451b47f83bc55ac0e19f8a8dc933404b978",
+        "ciphertext_size_bytes": 332856,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v15",
+        "verification_status": "RECORDED"
+      },
+      "hash": "1abcc83b7044bf5adb1555e4058e187d8e24b60f965d0ed0a5a766ab9ed2efc6"
+    },
+    {
+      "index": 85,
+      "timestamp": "2026-11-28T07:22:09.600844+00:00",
+      "previous_hash": "1abcc83b7044bf5adb1555e4058e187d8e24b60f965d0ed0a5a766ab9ed2efc6",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 15,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "6e501c99088309045442bcea54678971cf920792ee0d4d53ec5f08d2a676abab",
+        "encrypted_update_hash": "6e501c99088309045442bcea54678971cf920792ee0d4d53ec5f08d2a676abab",
+        "ciphertext_size_bytes": 331555,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v15",
+        "verification_status": "RECORDED"
+      },
+      "hash": "c26853d376e997feadb7499772f3c73276d3097e3add87cabf5e625da8494562"
+    },
+    {
+      "index": 86,
+      "timestamp": "2026-11-28T07:22:09.602611+00:00",
+      "previous_hash": "c26853d376e997feadb7499772f3c73276d3097e3add87cabf5e625da8494562",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 15,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "e7a1d08bebde46b247c5dc1f0a75bd47e07311dbff3f43e277c3968d0cb0c92b",
+        "encrypted_update_hash": "e7a1d08bebde46b247c5dc1f0a75bd47e07311dbff3f43e277c3968d0cb0c92b",
+        "ciphertext_size_bytes": 331660,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v15",
+        "verification_status": "RECORDED"
+      },
+      "hash": "f918d5b4c0500ca1e3f08244dcc064a753ed3c396a13d846c117258c63601314"
+    },
+    {
+      "index": 87,
+      "timestamp": "2026-11-28T07:22:09.604389+00:00",
+      "previous_hash": "f918d5b4c0500ca1e3f08244dcc064a753ed3c396a13d846c117258c63601314",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 15,
+        "model_version": "global-v15",
+        "aggregated_update_hash": "9e36a845c06a71493fd0f8c741eae37844895f3717e42388c158e203e0258ac0",
+        "global_model_hash": "308a1ede7bd60f42ed10ade9db95a4c7add881069f7e880a5ac44eb44bc74c05",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "10b06bd02bf6f71d893529e86738ea2a1516f8db657c20f3f562cd082633217b"
+    },
+    {
+      "index": 88,
+      "timestamp": "2026-11-28T07:22:27.895218+00:00",
+      "previous_hash": "10b06bd02bf6f71d893529e86738ea2a1516f8db657c20f3f562cd082633217b",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 16,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "616475bd29d76f79485a25bea9421c8fa7b4a237944543c32ce3b2ef7f737fa8",
+        "encrypted_update_hash": "616475bd29d76f79485a25bea9421c8fa7b4a237944543c32ce3b2ef7f737fa8",
+        "ciphertext_size_bytes": 331308,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v16",
+        "verification_status": "RECORDED"
+      },
+      "hash": "de5d327dca5e986e234c57f00ea314ec6c74ebd9c41860073581ba1a1fef708e"
+    },
+    {
+      "index": 89,
+      "timestamp": "2026-11-28T07:22:27.897373+00:00",
+      "previous_hash": "de5d327dca5e986e234c57f00ea314ec6c74ebd9c41860073581ba1a1fef708e",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 16,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "c1b7b589a9d02e8f9cc3c251fbd1ab272bc40d68ed6f3ca555b3b7da4c83d4f7",
+        "encrypted_update_hash": "c1b7b589a9d02e8f9cc3c251fbd1ab272bc40d68ed6f3ca555b3b7da4c83d4f7",
+        "ciphertext_size_bytes": 331550,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v16",
+        "verification_status": "RECORDED"
+      },
+      "hash": "2ad97d0090f99b31fa7fd3c3791d1fa37f985ca277cbd8af859ddb50fe5b3f07"
+    },
+    {
+      "index": 90,
+      "timestamp": "2026-11-28T07:22:27.899166+00:00",
+      "previous_hash": "2ad97d0090f99b31fa7fd3c3791d1fa37f985ca277cbd8af859ddb50fe5b3f07",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 16,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "eac6efe478169df910f14dca5916c18c5b012562178c87ffcd6c3fc0d2691255",
+        "encrypted_update_hash": "eac6efe478169df910f14dca5916c18c5b012562178c87ffcd6c3fc0d2691255",
+        "ciphertext_size_bytes": 331649,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v16",
+        "verification_status": "RECORDED"
+      },
+      "hash": "c3847f3c9224abc0f4c01964e761d59119ec4eca6eb339915936291415afd3e5"
+    },
+    {
+      "index": 91,
+      "timestamp": "2026-11-28T07:22:27.900957+00:00",
+      "previous_hash": "c3847f3c9224abc0f4c01964e761d59119ec4eca6eb339915936291415afd3e5",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 16,
+        "model_version": "global-v16",
+        "aggregated_update_hash": "2e516755edb0e304c09e24bba546eafc283661a956c8c5771b3b8ccbc6814c1e",
+        "global_model_hash": "9fd05417c94bcc9fd6b8cd752b2ffb6503cefb9e647a68a4bb13bc8116457957",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "bc2981751ba32550a9ba396cdc12beb8e94841d604755aafbc0bfb6efd8a7d72"
+    },
+    {
+      "index": 92,
+      "timestamp": "2026-11-28T07:22:47.399898+00:00",
+      "previous_hash": "bc2981751ba32550a9ba396cdc12beb8e94841d604755aafbc0bfb6efd8a7d72",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 17,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "1ffff709ee19c7399d68383c83dea355d7d40799278323ae690cc913a6649324",
+        "encrypted_update_hash": "1ffff709ee19c7399d68383c83dea355d7d40799278323ae690cc913a6649324",
+        "ciphertext_size_bytes": 331696,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v17",
+        "verification_status": "RECORDED"
+      },
+      "hash": "b599b12d14d8f874c5fdfba7fd24ccbf939f8a57f6b110f3a63dc5384198841f"
+    },
+    {
+      "index": 93,
+      "timestamp": "2026-11-28T07:22:47.402254+00:00",
+      "previous_hash": "b599b12d14d8f874c5fdfba7fd24ccbf939f8a57f6b110f3a63dc5384198841f",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 17,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "1c46d4e47173975e904251c2801ff0b73b8dde1e87bcf737c2f1f88f7500f037",
+        "encrypted_update_hash": "1c46d4e47173975e904251c2801ff0b73b8dde1e87bcf737c2f1f88f7500f037",
+        "ciphertext_size_bytes": 331492,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v17",
+        "verification_status": "RECORDED"
+      },
+      "hash": "7cd97c5b9cfef94d3278c38e453e0098466a62fb10489323ef6499abc8d0fb4d"
+    },
+    {
+      "index": 94,
+      "timestamp": "2026-11-28T07:22:47.404093+00:00",
+      "previous_hash": "7cd97c5b9cfef94d3278c38e453e0098466a62fb10489323ef6499abc8d0fb4d",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 17,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "05c849b903395a7de80bc494163dce7a6fb6b93c35f0f32892611bc38e447562",
+        "encrypted_update_hash": "05c849b903395a7de80bc494163dce7a6fb6b93c35f0f32892611bc38e447562",
+        "ciphertext_size_bytes": 331132,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v17",
+        "verification_status": "RECORDED"
+      },
+      "hash": "fe0854def7582a18fde2ad96e13ebb40cf9fccbc5377606dbdc045286081294e"
+    },
+    {
+      "index": 95,
+      "timestamp": "2026-11-28T07:22:47.406106+00:00",
+      "previous_hash": "fe0854def7582a18fde2ad96e13ebb40cf9fccbc5377606dbdc045286081294e",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 17,
+        "model_version": "global-v17",
+        "aggregated_update_hash": "9787c49655256f6d8b3a2f5f8aeb2cb811b8a7bbd03fe1a94aefae8dafa48491",
+        "global_model_hash": "18c2484200edc4f7af542ede81098b97c93e3818882862a5d01c552224b8c1bf",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "bc0d4e58f6cdc165b13558b589510a984c576879575f50e9c033bde688b4d089"
+    },
+    {
+      "index": 96,
+      "timestamp": "2026-11-28T07:23:08.900271+00:00",
+      "previous_hash": "bc0d4e58f6cdc165b13558b589510a984c576879575f50e9c033bde688b4d089",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 18,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "cf0301ee47f9909adfac625e4f75a62a07c646d1dc70b59fcbef11852e2e74ea",
+        "encrypted_update_hash": "cf0301ee47f9909adfac625e4f75a62a07c646d1dc70b59fcbef11852e2e74ea",
+        "ciphertext_size_bytes": 331423,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v18",
+        "verification_status": "RECORDED"
+      },
+      "hash": "ac3c01ce5b1df56af56c8a4f2807cf827e00917b103d1a34a546d584bfae7039"
+    },
+    {
+      "index": 97,
+      "timestamp": "2026-11-28T07:23:08.902531+00:00",
+      "previous_hash": "ac3c01ce5b1df56af56c8a4f2807cf827e00917b103d1a34a546d584bfae7039",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 18,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "26b08d6100d3bf3e8d9dc21e9932d0ec555196141a6d080034d3393d098fcaef",
+        "encrypted_update_hash": "26b08d6100d3bf3e8d9dc21e9932d0ec555196141a6d080034d3393d098fcaef",
+        "ciphertext_size_bytes": 331487,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v18",
+        "verification_status": "RECORDED"
+      },
+      "hash": "2dc123998bf7ebaff08f6bc279661f4f44158b95fa129d89f38d6c9fc768e8d5"
+    },
+    {
+      "index": 98,
+      "timestamp": "2026-11-28T07:23:08.904401+00:00",
+      "previous_hash": "2dc123998bf7ebaff08f6bc279661f4f44158b95fa129d89f38d6c9fc768e8d5",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 18,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "6cb63d0b066cdcd1f67aeee74702eb2aa0abdd4379115f079c59f6232260f307",
+        "encrypted_update_hash": "6cb63d0b066cdcd1f67aeee74702eb2aa0abdd4379115f079c59f6232260f307",
+        "ciphertext_size_bytes": 331561,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v18",
+        "verification_status": "RECORDED"
+      },
+      "hash": "edafa2471776ff6f5f719c92ba2faa669d898793f0d5787e595055bda85c39a5"
+    },
+    {
+      "index": 99,
+      "timestamp": "2026-11-28T07:23:08.906310+00:00",
+      "previous_hash": "edafa2471776ff6f5f719c92ba2faa669d898793f0d5787e595055bda85c39a5",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 18,
+        "model_version": "global-v18",
+        "aggregated_update_hash": "5d0011e9871b8903d6c4a273dfa9056ffd3fb41c067afdd52e118ec92631e874",
+        "global_model_hash": "5cd10408c89248728ebccef8b8736ed0fd8ebaec179ab8a5ff99aeba9691f568",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "ce46031303bd5f123945439838bf8904638799f1c832bc53b16fbd46e35c3438"
+    },
+    {
+      "index": 100,
+      "timestamp": "2026-11-28T07:23:32.881409+00:00",
+      "previous_hash": "ce46031303bd5f123945439838bf8904638799f1c832bc53b16fbd46e35c3438",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 19,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "41a89dea2fce3ee42674ccdb1e10462aa6ecb48d64a31ff039c88a53c5bdcc98",
+        "encrypted_update_hash": "41a89dea2fce3ee42674ccdb1e10462aa6ecb48d64a31ff039c88a53c5bdcc98",
+        "ciphertext_size_bytes": 331039,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v19",
+        "verification_status": "RECORDED"
+      },
+      "hash": "7e0152645072066785e9f6bfbeb036a47c47de2e001323f7b08aec90dd301116"
+    },
+    {
+      "index": 101,
+      "timestamp": "2026-11-28T07:23:32.884165+00:00",
+      "previous_hash": "7e0152645072066785e9f6bfbeb036a47c47de2e001323f7b08aec90dd301116",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 19,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "e84659b0ae46e62a1cedbdfa4a27079c7e6e4e0ce4bd445c8bf54659f5093548",
+        "encrypted_update_hash": "e84659b0ae46e62a1cedbdfa4a27079c7e6e4e0ce4bd445c8bf54659f5093548",
+        "ciphertext_size_bytes": 331585,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v19",
+        "verification_status": "RECORDED"
+      },
+      "hash": "a80dd90b4f36bd45bab7134e97faf9018991b5b7dc95a82bb93711ff816376bf"
+    },
+    {
+      "index": 102,
+      "timestamp": "2026-11-28T07:23:32.886833+00:00",
+      "previous_hash": "a80dd90b4f36bd45bab7134e97faf9018991b5b7dc95a82bb93711ff816376bf",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 19,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "7119d0129550f4953ff2fbe6ebcf248a3f9aebde06aaa201fe701e21053c225c",
+        "encrypted_update_hash": "7119d0129550f4953ff2fbe6ebcf248a3f9aebde06aaa201fe701e21053c225c",
+        "ciphertext_size_bytes": 331567,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v19",
+        "verification_status": "RECORDED"
+      },
+      "hash": "70ac318e2e6fef4fd05b20a6df93df751f346bd57666f2501d41da162a757799"
+    },
+    {
+      "index": 103,
+      "timestamp": "2026-11-28T07:23:32.889436+00:00",
+      "previous_hash": "70ac318e2e6fef4fd05b20a6df93df751f346bd57666f2501d41da162a757799",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 19,
+        "model_version": "global-v19",
+        "aggregated_update_hash": "492c073fd1f80855fa51574b6753f8af2a2c9967ffcad84d19b1da881e486cb6",
+        "global_model_hash": "6a7762b4b799a76ec0235b96d77b0a51418700a4d8feb80452e37a056e695aa0",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "60f9d7df5679da22158dbf1281379ecc9824e991c73ea4efddc2faa338acd5ad"
+    },
+    {
+      "index": 104,
+      "timestamp": "2026-11-28T07:24:00.877840+00:00",
+      "previous_hash": "60f9d7df5679da22158dbf1281379ecc9824e991c73ea4efddc2faa338acd5ad",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 20,
+        "organization": "Organization_A",
+        "client_id": 1,
+        "update_hash": "5da0af02035af040cdd81dc5d4e577d5b8ea0b7b424032a02fce6760c7c09b95",
+        "encrypted_update_hash": "5da0af02035af040cdd81dc5d4e577d5b8ea0b7b424032a02fce6760c7c09b95",
+        "ciphertext_size_bytes": 331110,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v20",
+        "verification_status": "RECORDED"
+      },
+      "hash": "34cc77732178dfcc3cf8292f1b5035031d5b96088befe878eca67d1efdda25ae"
+    },
+    {
+      "index": 105,
+      "timestamp": "2026-11-28T07:24:00.880981+00:00",
+      "previous_hash": "34cc77732178dfcc3cf8292f1b5035031d5b96088befe878eca67d1efdda25ae",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 20,
+        "organization": "Organization_B",
+        "client_id": 2,
+        "update_hash": "87f26f4c52e2dad32e5602621a169c5b8df81c46ac9e8f1035bfb5c3db2e508c",
+        "encrypted_update_hash": "87f26f4c52e2dad32e5602621a169c5b8df81c46ac9e8f1035bfb5c3db2e508c",
+        "ciphertext_size_bytes": 331101,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v20",
+        "verification_status": "RECORDED"
+      },
+      "hash": "96f91e3537ac13a72cf0c1cab0ea953023bf8e9df39d36ce73d2c6e57331e08f"
+    },
+    {
+      "index": 106,
+      "timestamp": "2026-11-28T07:24:00.883382+00:00",
+      "previous_hash": "96f91e3537ac13a72cf0c1cab0ea953023bf8e9df39d36ce73d2c6e57331e08f",
+      "data": {
+        "event": "FL_UPDATE",
+        "round": 20,
+        "organization": "Organization_C",
+        "client_id": 3,
+        "update_hash": "dbaa94d86bb46c27fe7fbea8a4ab50b7ba13ebb36cd3535522bfea6f46cb1f46",
+        "encrypted_update_hash": "dbaa94d86bb46c27fe7fbea8a4ab50b7ba13ebb36cd3535522bfea6f46cb1f46",
+        "ciphertext_size_bytes": 331595,
+        "aggregation_weight": 0.3333333333333333,
+        "model_version": "global-v20",
+        "verification_status": "RECORDED"
+      },
+      "hash": "a3d49883fc40fd93519ed48ed0672d190222f9524d077e602e22658e944d0f27"
+    },
+    {
+      "index": 107,
+      "timestamp": "2026-11-28T07:24:00.885689+00:00",
+      "previous_hash": "a3d49883fc40fd93519ed48ed0672d190222f9524d077e602e22658e944d0f27",
+      "data": {
+        "event": "GLOBAL_MODEL",
+        "round": 20,
+        "model_version": "global-v20",
+        "aggregated_update_hash": "c9b2944cda9ab3b960f95a1b4aca5d3bf3bc442be81023b0f6691d68b7c86a1a",
+        "global_model_hash": "2709f19689f5e156fa5eb18609c8791baf51f7f28c7a6bad82868b8a1a09c50a",
+        "verification_status": "VERIFIED"
+      },
+      "hash": "fdca5943de6c422d39e966e7cc601254cdafc01b85f508f1fce2e9c9f77b31fa"
+    },
+    {
+      "index": 108,
+      "timestamp": "2026-11-28T07:24:01.586477+00:00",
+      "previous_hash": "fdca5943de6c422d39e966e7cc601254cdafc01b85f508f1fce2e9c9f77b31fa",
+      "data": {
+        "event": "MODEL_REGISTERED",
+        "model_id": "1d81fd18139c4891",
+        "model_version": "global-v20",
+        "training_round": 20,
+        "model_hash": "1d81fd18139c4891db6389001d2b4926819253fbb467ad0b982052cbf7423d73",
+        "artifact_name": "global_model.pkl",
+        "verification_status": "REGISTERED",
+        "round_model_hash": "2709f19689f5e156fa5eb18609c8791baf51f7f28c7a6bad82868b8a1a09c50a",
+        "xai_method": "SHAP TreeExplainer",
+        "xai_enabled": true,
+        "xai_top_features": 30,
+        "communication_rounds": 20
+      },
+      "hash": "658ae9a9cf95ec0ac650f1b9c4045746f7a459dfd1678524c18581f3da289415"
+    }
+  ]
+}

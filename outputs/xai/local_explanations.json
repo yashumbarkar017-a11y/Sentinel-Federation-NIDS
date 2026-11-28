@@ -1,0 +1,1032 @@
+[
+  {
+    "prediction": 8,
+    "confidence": 0.8612746428914428,
+    "predicted_class_index": 8,
+    "top_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.441198083458965,
+        "shap_value": 0.8127225637435913,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4464039766848231,
+        "shap_value": 0.48251081506411236,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9501010720721665,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059861402309778,
+        "shap_value": 0.3647301097710927,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235310129909679,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "positive_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.441198083458965,
+        "shap_value": 0.8127225637435913,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4464039766848231,
+        "shap_value": 0.48251081506411236,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9501010720721665,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059861402309778,
+        "shap_value": 0.3647301097710927,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235310129909679,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "negative_features": [
+      {
+        "feature": "Fwd IAT Min",
+        "value": -0.2277380418179616,
+        "shap_value": -0.013030662201344967,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Init Bwd Win Byts",
+        "value": -0.2841081754291888,
+        "shap_value": -0.009592852070151517,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd PSH Flags",
+        "value": -0.1724816664937959,
+        "shap_value": -0.007871827576309443,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Tot Bwd Pkts",
+        "value": -0.0296776617383416,
+        "shap_value": -0.006594674661755562,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Down/Up Ratio",
+        "value": -0.8241350924002158,
+        "shap_value": -0.005466251168400049,
+        "direction": "away_from_prediction"
+      }
+    ],
+    "human_readable": "The federated model classified this flow as class 8 with 86.1% predicted probability.\nFeatures contributing toward this prediction:\n- Bwd IAT Mean: SHAP +0.8127\n- Flow IAT Std: SHAP +0.4825\n- Bwd IAT Max: SHAP +0.4498\n- Flow Pkts/s: SHAP +0.3647\n- Bwd IAT Min: SHAP +0.2992\nFeatures contributing away from this prediction:\n- Fwd IAT Min: SHAP -0.0130\n- Init Bwd Win Byts: SHAP -0.0096\n- Fwd PSH Flags: SHAP -0.0079\n- Tot Bwd Pkts: SHAP -0.0066\n- Down/Up Ratio: SHAP -0.0055\nSHAP contributions describe the model output and should not be interpreted as proof of causal behavior.",
+    "row_index": 199
+  },
+  {
+    "prediction": 8,
+    "confidence": 0.8612746428914428,
+    "predicted_class_index": 8,
+    "top_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.465396456840245,
+        "shap_value": 0.7469891707102456,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4076309912555662,
+        "shap_value": 0.49181466301282245,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.989333147320945,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059860988729762,
+        "shap_value": 0.37142669161160785,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.2353348632598986,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "positive_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.465396456840245,
+        "shap_value": 0.7469891707102456,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4076309912555662,
+        "shap_value": 0.49181466301282245,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.989333147320945,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059860988729762,
+        "shap_value": 0.37142669161160785,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.2353348632598986,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "negative_features": [
+      {
+        "feature": "Init Bwd Win Byts",
+        "value": -0.2841081754291888,
+        "shap_value": -0.020760222493360438,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd IAT Min",
+        "value": -0.2277339355719085,
+        "shap_value": -0.011330658880372841,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd PSH Flags",
+        "value": -0.1724816664937959,
+        "shap_value": -0.007633955217897892,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Tot Bwd Pkts",
+        "value": -0.0296776617383416,
+        "shap_value": -0.006594674661755562,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Down/Up Ratio",
+        "value": -0.8241350924002158,
+        "shap_value": -0.005380392850687106,
+        "direction": "away_from_prediction"
+      }
+    ],
+    "human_readable": "The federated model classified this flow as class 8 with 86.1% predicted probability.\nFeatures contributing toward this prediction:\n- Bwd IAT Mean: SHAP +0.7470\n- Flow IAT Std: SHAP +0.4918\n- Bwd IAT Max: SHAP +0.4498\n- Flow Pkts/s: SHAP +0.3714\n- Bwd IAT Min: SHAP +0.2992\nFeatures contributing away from this prediction:\n- Init Bwd Win Byts: SHAP -0.0208\n- Fwd IAT Min: SHAP -0.0113\n- Fwd PSH Flags: SHAP -0.0076\n- Tot Bwd Pkts: SHAP -0.0066\n- Down/Up Ratio: SHAP -0.0054\nSHAP contributions describe the model output and should not be interpreted as proof of causal behavior.",
+    "row_index": 869
+  },
+  {
+    "prediction": 8,
+    "confidence": 0.8612746428914428,
+    "predicted_class_index": 8,
+    "top_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4566125587448644,
+        "shap_value": 0.7469891707102456,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4052079175676022,
+        "shap_value": 0.49181466301282245,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.974949959992536,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059860964473731,
+        "shap_value": 0.37142669161160785,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.2355243300559207,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "positive_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4566125587448644,
+        "shap_value": 0.7469891707102456,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4052079175676022,
+        "shap_value": 0.49181466301282245,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.974949959992536,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059860964473731,
+        "shap_value": 0.37142669161160785,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.2355243300559207,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "negative_features": [
+      {
+        "feature": "Init Bwd Win Byts",
+        "value": -0.2841081754291888,
+        "shap_value": -0.020760222493360438,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd IAT Min",
+        "value": -0.2277332511975663,
+        "shap_value": -0.011330658880372841,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd PSH Flags",
+        "value": -0.1724816664937959,
+        "shap_value": -0.007633955217897892,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Tot Bwd Pkts",
+        "value": -0.0296776617383416,
+        "shap_value": -0.006594674661755562,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Down/Up Ratio",
+        "value": -0.8241350924002158,
+        "shap_value": -0.005380392850687106,
+        "direction": "away_from_prediction"
+      }
+    ],
+    "human_readable": "The federated model classified this flow as class 8 with 86.1% predicted probability.\nFeatures contributing toward this prediction:\n- Bwd IAT Mean: SHAP +0.7470\n- Flow IAT Std: SHAP +0.4918\n- Bwd IAT Max: SHAP +0.4498\n- Flow Pkts/s: SHAP +0.3714\n- Bwd IAT Min: SHAP +0.2992\nFeatures contributing away from this prediction:\n- Init Bwd Win Byts: SHAP -0.0208\n- Fwd IAT Min: SHAP -0.0113\n- Fwd PSH Flags: SHAP -0.0076\n- Tot Bwd Pkts: SHAP -0.0066\n- Down/Up Ratio: SHAP -0.0054\nSHAP contributions describe the model output and should not be interpreted as proof of causal behavior.",
+    "row_index": 618
+  },
+  {
+    "prediction": 8,
+    "confidence": 0.8612746428914428,
+    "predicted_class_index": 8,
+    "top_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4576800325281507,
+        "shap_value": 0.8127225637435913,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4509292471610162,
+        "shap_value": 0.4824097255865733,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.976901656819998,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059861446477011,
+        "shap_value": 0.3647301097710927,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235216796512624,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "positive_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4576800325281507,
+        "shap_value": 0.8127225637435913,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4509292471610162,
+        "shap_value": 0.4824097255865733,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.976901656819998,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059861446477011,
+        "shap_value": 0.3647301097710927,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235216796512624,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "negative_features": [
+      {
+        "feature": "Fwd IAT Min",
+        "value": -0.2277345577304014,
+        "shap_value": -0.012830369795362152,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Init Bwd Win Byts",
+        "value": -0.2841081754291888,
+        "shap_value": -0.009592852070151517,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd PSH Flags",
+        "value": -0.1724816664937959,
+        "shap_value": -0.007871827576309443,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Tot Bwd Pkts",
+        "value": -0.0296776617383416,
+        "shap_value": -0.006594674661755562,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Down/Up Ratio",
+        "value": -0.8241350924002158,
+        "shap_value": -0.005465557643522819,
+        "direction": "away_from_prediction"
+      }
+    ],
+    "human_readable": "The federated model classified this flow as class 8 with 86.1% predicted probability.\nFeatures contributing toward this prediction:\n- Bwd IAT Mean: SHAP +0.8127\n- Flow IAT Std: SHAP +0.4824\n- Bwd IAT Max: SHAP +0.4498\n- Flow Pkts/s: SHAP +0.3647\n- Bwd IAT Min: SHAP +0.2992\nFeatures contributing away from this prediction:\n- Fwd IAT Min: SHAP -0.0128\n- Init Bwd Win Byts: SHAP -0.0096\n- Fwd PSH Flags: SHAP -0.0079\n- Tot Bwd Pkts: SHAP -0.0066\n- Down/Up Ratio: SHAP -0.0055\nSHAP contributions describe the model output and should not be interpreted as proof of causal behavior.",
+    "row_index": 41
+  },
+  {
+    "prediction": 8,
+    "confidence": 0.8612746428914428,
+    "predicted_class_index": 8,
+    "top_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.448249633323792,
+        "shap_value": 0.8127225637435913,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4480031550900698,
+        "shap_value": 0.4824097255865733,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9616322207680983,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059861421255489,
+        "shap_value": 0.3647301097710927,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235179540931633,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "positive_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.448249633323792,
+        "shap_value": 0.8127225637435913,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4480031550900698,
+        "shap_value": 0.4824097255865733,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9616322207680983,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059861421255489,
+        "shap_value": 0.3647301097710927,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235179540931633,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "negative_features": [
+      {
+        "feature": "Fwd IAT Min",
+        "value": -0.2277351798888943,
+        "shap_value": -0.012830369795362152,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Init Bwd Win Byts",
+        "value": -0.2841081754291888,
+        "shap_value": -0.009592852070151517,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd PSH Flags",
+        "value": -0.1724816664937959,
+        "shap_value": -0.007871827576309443,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Tot Bwd Pkts",
+        "value": -0.0296776617383416,
+        "shap_value": -0.006594674661755562,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Down/Up Ratio",
+        "value": -0.8241350924002158,
+        "shap_value": -0.005465557643522819,
+        "direction": "away_from_prediction"
+      }
+    ],
+    "human_readable": "The federated model classified this flow as class 8 with 86.1% predicted probability.\nFeatures contributing toward this prediction:\n- Bwd IAT Mean: SHAP +0.8127\n- Flow IAT Std: SHAP +0.4824\n- Bwd IAT Max: SHAP +0.4498\n- Flow Pkts/s: SHAP +0.3647\n- Bwd IAT Min: SHAP +0.2992\nFeatures contributing away from this prediction:\n- Fwd IAT Min: SHAP -0.0128\n- Init Bwd Win Byts: SHAP -0.0096\n- Fwd PSH Flags: SHAP -0.0079\n- Tot Bwd Pkts: SHAP -0.0066\n- Down/Up Ratio: SHAP -0.0055\nSHAP contributions describe the model output and should not be interpreted as proof of causal behavior.",
+    "row_index": 849
+  },
+  {
+    "prediction": 8,
+    "confidence": 0.8612746428914428,
+    "predicted_class_index": 8,
+    "top_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4481531990547873,
+        "shap_value": 0.8127225637435913,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4485106245288764,
+        "shap_value": 0.4825294514497121,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.961411243477962,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059861420997544,
+        "shap_value": 0.3647301097710927,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235269685437622,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "positive_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4481531990547873,
+        "shap_value": 0.8127225637435913,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4485106245288764,
+        "shap_value": 0.4825294514497121,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.961411243477962,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059861420997544,
+        "shap_value": 0.3647301097710927,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235269685437622,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "negative_features": [
+      {
+        "feature": "Fwd IAT Min",
+        "value": -0.2277345577304014,
+        "shap_value": -0.012830369795362152,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Init Bwd Win Byts",
+        "value": -0.2841081754291888,
+        "shap_value": -0.009592852070151517,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd PSH Flags",
+        "value": -0.1724816664937959,
+        "shap_value": -0.007871827576309443,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Tot Bwd Pkts",
+        "value": -0.0296776617383416,
+        "shap_value": -0.006594674661755562,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Down/Up Ratio",
+        "value": -0.8241350924002158,
+        "shap_value": -0.005465557643522819,
+        "direction": "away_from_prediction"
+      }
+    ],
+    "human_readable": "The federated model classified this flow as class 8 with 86.1% predicted probability.\nFeatures contributing toward this prediction:\n- Bwd IAT Mean: SHAP +0.8127\n- Flow IAT Std: SHAP +0.4825\n- Bwd IAT Max: SHAP +0.4498\n- Flow Pkts/s: SHAP +0.3647\n- Bwd IAT Min: SHAP +0.2992\nFeatures contributing away from this prediction:\n- Fwd IAT Min: SHAP -0.0128\n- Init Bwd Win Byts: SHAP -0.0096\n- Fwd PSH Flags: SHAP -0.0079\n- Tot Bwd Pkts: SHAP -0.0066\n- Down/Up Ratio: SHAP -0.0055\nSHAP contributions describe the model output and should not be interpreted as proof of causal behavior.",
+    "row_index": 10
+  },
+  {
+    "prediction": 8,
+    "confidence": 0.8612746428914428,
+    "predicted_class_index": 8,
+    "top_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4383702378113967,
+        "shap_value": 0.7334487636884053,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.3987077891770494,
+        "shap_value": 0.49181466301282245,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9454265696127617,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059860914006478,
+        "shap_value": 0.37142669161160785,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235432629993314,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "positive_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4383702378113967,
+        "shap_value": 0.7334487636884053,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.3987077891770494,
+        "shap_value": 0.49181466301282245,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9454265696127617,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059860914006478,
+        "shap_value": 0.37142669161160785,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235432629993314,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "negative_features": [
+      {
+        "feature": "Init Bwd Win Byts",
+        "value": -0.2841081754291888,
+        "shap_value": -0.028908522023508944,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd IAT Min",
+        "value": -0.2277339355719085,
+        "shap_value": -0.010291105136275291,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd PSH Flags",
+        "value": -0.1724816664937959,
+        "shap_value": -0.007604370824992657,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Tot Bwd Pkts",
+        "value": -0.0296776617383416,
+        "shap_value": -0.006594674661755562,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Down/Up Ratio",
+        "value": -0.8241350924002158,
+        "shap_value": -0.005355704575777054,
+        "direction": "away_from_prediction"
+      }
+    ],
+    "human_readable": "The federated model classified this flow as class 8 with 86.1% predicted probability.\nFeatures contributing toward this prediction:\n- Bwd IAT Mean: SHAP +0.7334\n- Flow IAT Std: SHAP +0.4918\n- Bwd IAT Max: SHAP +0.4498\n- Flow Pkts/s: SHAP +0.3714\n- Bwd IAT Min: SHAP +0.2992\nFeatures contributing away from this prediction:\n- Init Bwd Win Byts: SHAP -0.0289\n- Fwd IAT Min: SHAP -0.0103\n- Fwd PSH Flags: SHAP -0.0076\n- Tot Bwd Pkts: SHAP -0.0066\n- Down/Up Ratio: SHAP -0.0054\nSHAP contributions describe the model output and should not be interpreted as proof of causal behavior.",
+    "row_index": 393
+  },
+  {
+    "prediction": 8,
+    "confidence": 0.8612746428914428,
+    "predicted_class_index": 8,
+    "top_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4551415583729725,
+        "shap_value": 0.8127225637435913,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.450241709807773,
+        "shap_value": 0.48251081506411236,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9726930059051906,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.205986143970057,
+        "shap_value": 0.3647301097710927,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235344196599604,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "positive_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4551415583729725,
+        "shap_value": 0.8127225637435913,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.450241709807773,
+        "shap_value": 0.48251081506411236,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9726930059051906,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.205986143970057,
+        "shap_value": 0.3647301097710927,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.235344196599604,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "negative_features": [
+      {
+        "feature": "Fwd IAT Min",
+        "value": -0.2277383528972081,
+        "shap_value": -0.013030662201344967,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Init Bwd Win Byts",
+        "value": -0.2841081754291888,
+        "shap_value": -0.009592852070151517,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd PSH Flags",
+        "value": -0.1724816664937959,
+        "shap_value": -0.007871827576309443,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Tot Bwd Pkts",
+        "value": -0.0296776617383416,
+        "shap_value": -0.006594674661755562,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Down/Up Ratio",
+        "value": -0.8241350924002158,
+        "shap_value": -0.005466251168400049,
+        "direction": "away_from_prediction"
+      }
+    ],
+    "human_readable": "The federated model classified this flow as class 8 with 86.1% predicted probability.\nFeatures contributing toward this prediction:\n- Bwd IAT Mean: SHAP +0.8127\n- Flow IAT Std: SHAP +0.4825\n- Bwd IAT Max: SHAP +0.4498\n- Flow Pkts/s: SHAP +0.3647\n- Bwd IAT Min: SHAP +0.2992\nFeatures contributing away from this prediction:\n- Fwd IAT Min: SHAP -0.0130\n- Init Bwd Win Byts: SHAP -0.0096\n- Fwd PSH Flags: SHAP -0.0079\n- Tot Bwd Pkts: SHAP -0.0066\n- Down/Up Ratio: SHAP -0.0055\nSHAP contributions describe the model output and should not be interpreted as proof of causal behavior.",
+    "row_index": 776
+  },
+  {
+    "prediction": 8,
+    "confidence": 0.8612741574982816,
+    "predicted_class_index": 8,
+    "top_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4304033179301716,
+        "shap_value": 0.7469891707102456,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.3971704398233298,
+        "shap_value": 0.49181466301282245,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9326299401814264,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059860890933089,
+        "shap_value": 0.37142669161160785,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.2352570854290192,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "positive_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4304033179301716,
+        "shap_value": 0.7469891707102456,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.3971704398233298,
+        "shap_value": 0.49181466301282245,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9326299401814264,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059860890933089,
+        "shap_value": 0.37142669161160785,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.2352570854290192,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "negative_features": [
+      {
+        "feature": "Init Bwd Win Byts",
+        "value": -0.2841081754291888,
+        "shap_value": -0.020760222493360438,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd IAT Min",
+        "value": -0.2277269051809388,
+        "shap_value": -0.011330658880372841,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd PSH Flags",
+        "value": -0.1724816664937959,
+        "shap_value": -0.007633955217897892,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Tot Bwd Pkts",
+        "value": -0.0296776617383416,
+        "shap_value": -0.006594674661755562,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Down/Up Ratio",
+        "value": -0.8241350924002158,
+        "shap_value": -0.005380392850687106,
+        "direction": "away_from_prediction"
+      }
+    ],
+    "human_readable": "The federated model classified this flow as class 8 with 86.1% predicted probability.\nFeatures contributing toward this prediction:\n- Bwd IAT Mean: SHAP +0.7470\n- Flow IAT Std: SHAP +0.4918\n- Bwd IAT Max: SHAP +0.4498\n- Flow Pkts/s: SHAP +0.3714\n- Bwd IAT Min: SHAP +0.2992\nFeatures contributing away from this prediction:\n- Init Bwd Win Byts: SHAP -0.0208\n- Fwd IAT Min: SHAP -0.0113\n- Fwd PSH Flags: SHAP -0.0076\n- Tot Bwd Pkts: SHAP -0.0066\n- Down/Up Ratio: SHAP -0.0054\nSHAP contributions describe the model output and should not be interpreted as proof of causal behavior.",
+    "row_index": 691
+  },
+  {
+    "prediction": 8,
+    "confidence": 0.8612741574982816,
+    "predicted_class_index": 8,
+    "top_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4580492507710523,
+        "shap_value": 0.7469891707102456,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4048485154166763,
+        "shap_value": 0.49181466301282245,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9775034815345545,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059860968718174,
+        "shap_value": 0.37142669161160785,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.2352126742875873,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "positive_features": [
+      {
+        "feature": "Bwd IAT Mean",
+        "value": 3.4580492507710523,
+        "shap_value": 0.7469891707102456,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow IAT Std",
+        "value": 1.4048485154166763,
+        "shap_value": 0.49181466301282245,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Max",
+        "value": 3.9775034815345545,
+        "shap_value": 0.4498251627276962,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Flow Pkts/s",
+        "value": -0.2059860968718174,
+        "shap_value": 0.37142669161160785,
+        "direction": "toward_prediction"
+      },
+      {
+        "feature": "Bwd IAT Min",
+        "value": 2.2352126742875873,
+        "shap_value": 0.2991738142445683,
+        "direction": "toward_prediction"
+      }
+    ],
+    "negative_features": [
+      {
+        "feature": "Init Bwd Win Byts",
+        "value": -0.2841081754291888,
+        "shap_value": -0.020760222493360438,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd IAT Min",
+        "value": -0.2277239188201729,
+        "shap_value": -0.011330658880372841,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Fwd PSH Flags",
+        "value": -0.1724816664937959,
+        "shap_value": -0.007633955217897892,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Tot Bwd Pkts",
+        "value": -0.0296776617383416,
+        "shap_value": -0.006594674661755562,
+        "direction": "away_from_prediction"
+      },
+      {
+        "feature": "Down/Up Ratio",
+        "value": -0.8241350924002158,
+        "shap_value": -0.005380392850687106,
+        "direction": "away_from_prediction"
+      }
+    ],
+    "human_readable": "The federated model classified this flow as class 8 with 86.1% predicted probability.\nFeatures contributing toward this prediction:\n- Bwd IAT Mean: SHAP +0.7470\n- Flow IAT Std: SHAP +0.4918\n- Bwd IAT Max: SHAP +0.4498\n- Flow Pkts/s: SHAP +0.3714\n- Bwd IAT Min: SHAP +0.2992\nFeatures contributing away from this prediction:\n- Init Bwd Win Byts: SHAP -0.0208\n- Fwd IAT Min: SHAP -0.0113\n- Fwd PSH Flags: SHAP -0.0076\n- Tot Bwd Pkts: SHAP -0.0066\n- Down/Up Ratio: SHAP -0.0054\nSHAP contributions describe the model output and should not be interpreted as proof of causal behavior.",
+    "row_index": 993
+  }
+]

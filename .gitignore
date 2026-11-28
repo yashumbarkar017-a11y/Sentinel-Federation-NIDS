@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+venv312/
+.DS_Store
+.vscode/
+
+# Dataset files
+dataset/*.csv
+*.csv
+
+# Generated models and outputs
+*.pkl
+*.joblib
+outputs/models/
+outputs/plots/
+outputs/metadata/
+
+# Logs
+*.log
+
+# Secrets
+.env
+*.key
+*.pem
+*.secret
